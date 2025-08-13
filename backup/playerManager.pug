@@ -1,0 +1,37 @@
+doctype html
+html
+  head
+    title Competition Player Manager
+    link(rel="stylesheet", href="/styles.css")
+    style.
+      table {
+        margin-top: 20px;
+      }
+      td, th {
+        padding: 6px 10px;
+      }
+      textarea {
+        height: 100px;
+      }
+  body
+    h1 Competition Player Manager
+
+    h3 Master Player List
+    textarea#allPlayers
+
+    button(onclick="generatePlayerTable()") Generate Table
+
+    #playerTableContainer
+
+    button(onclick="saveCompetitions()") Save Competitions
+
+    .columns
+      .column
+        h4 Competition 1 Players
+        textarea#comp1Players(readonly)
+      .column
+        h4 Competition 2 Players
+        textarea#comp2Players(readonly)
+
+    script(src="/js/playerManager.js")
+
